@@ -1,0 +1,23 @@
+<main>
+<div class="news">
+<div class="mainarea">
+<div class="mainarea-contents">
+<div class="mainarea-contents-text">
+<p>本サイトは、<br />groupAsk様製作の"誰でもシナリオを作れるフリーゲーム"カードワースの<br />シナリオや、素材を配布そして布教するサイトです</p>
+<p></p>
+<h2>免責事項</h2>
+<p><img src="https://titlogic.web.fc2.com/img/Cc_by-nc-nd_icon.svg.png" width="110" height="39" /><br />本サイトで配布している素材や画像の無断転載を禁止します。<br />また、これらの著作権はすべて管理者「仲野くろこ」にあります</p>
+<h2>カードワースとは？</h2>
+<p><span style="font-size: 12pt;">groupASKが開発した、"誰でも手軽にシナリオをつくれる"TRPGスタイルのフリーゲームです。<br />2023年8月18日に25周年を迎えました。<br />インターネット初期発表のため、作動に必要なPCスペックは非常に少ないです。<br />Windows11での導入の際はエディションの確認をしてください。<br /><br />標準的な冒険談ファンタジーを基本としていますが、<br />1.28期にプレイ中の雰囲気を変えるパッケージ、『バリアント』が発案されたこともあり、<br /><br />ASK自身での開発は1.20を最後に終了しましたが、<br />愛護会に引き継がれ、1.28を経て再構築したVer1.50へ更新し現環境の基本になりました。<br />その後、Nextとオープンソースでの再構築を目的としたPyが登場します。スマートフォン向けのWebもついに完成しました。<br />バージョンごとの違いについては、COLUMN：４つのエンジンにて<br /><br />遊んでみようという方はメニューから全5回の[How to]へ</span></p>
+<h2>更新履歴</h2>
+<p><b>現在、FC2版を移植中です<br /></b></p>
+<div class="infotable">
+<p>2026年10月24日<time datetime="2026-06-02">移植開始</time></p>
+</div>
+</div>
+</div>
+
+</main>
+</body>
+
+</html>
