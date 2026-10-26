@@ -1,10 +1,10 @@
-<span style="font-size:18px;">平時調査</span><br>
+<h1>>平時調査</h1>
 その広告に興味があるのかい？－<br>
-<h1>ダウンロード</h1><br>
+<h2>ダウンロード</h2><br>
 <a href="https://github.com/swdf-kuroko/EDR-Archives/blob/main/RoutineRecon_2.3.7z">Ver2.3</a>
 <br>
 メンテナンスページ内[･･･]からdownloadをクリックしてください。<br>
-<h1>更新履歴</h1>
+<h2>更新履歴</h2>
 
 <h3>2026/10/26 Ver:2.3</h3>
 <br>
