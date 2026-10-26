@@ -12,6 +12,7 @@
 <h2>更新履歴</h2>
 <p><b>現在、FC2版を移植中です<br /></b></p>
 <div class="infotable">
+<p>2026年10月26日<time datetime="2026-06-02">SCENARIOとResourceにページを分割、リソース系移植完了</time></p>
 <p>2026年10月24日<time datetime="2026-06-02">移植開始</time></p>
 </div>
 </div>
