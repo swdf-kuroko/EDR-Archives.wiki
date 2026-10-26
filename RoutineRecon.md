@@ -1,3 +1,5 @@
+<h1>＞平時調査</h1><br>
+その広告に興味があるのかい？－<br>
 <h1>ダウンロード</h1><br>
 <a href="https://github.com/swdf-kuroko/EDR-Archives/blob/main/RoutineRecon_2.3.7z">Ver2.3</a>
 <br>
