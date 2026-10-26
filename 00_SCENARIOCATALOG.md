@@ -9,7 +9,7 @@
 
 <h2 class="news-title">調達系 / クラフト シナリオ</h2>
 
-[探偵の街 八鷹](DetectiveTown_1.43.zip)　Ver:1.4
+[探偵の街 八鷹](DetectiveTown)　Ver:1.4
 <td>Ver1.28以降</td>
 <td>最終更新：2022/12/14</td>
 <p>Modern2/Modern3(刑事)推奨</p>
