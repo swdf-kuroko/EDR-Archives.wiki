@@ -9,7 +9,6 @@
 
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_travel01.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/wiki/DetectiveTown">探偵の街「八鷹」</a></th>
   </tr>
     <tr>
@@ -32,7 +31,6 @@
 
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_travel02.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/wiki/Paukapua">幻夢の中継港 パウカプア</a></th>
   </tr>
   <tr>
@@ -54,7 +52,6 @@
 
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_craft.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/wiki/Hideout">片隅の工房</a></th>
   </tr>
   <tr>
@@ -80,7 +77,6 @@
 
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_investigation01.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/wiki/RoutineRecon">平時調査</a></th>
   </tr>
   <tr>
@@ -107,7 +103,6 @@
 
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_investigation02.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/blob/main/Johndoes_1.8.zip">語らぬ遺体</a></th>
   </tr>
   <tr>
@@ -129,7 +124,6 @@
 
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_investigation03.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/blob/main/Abandoned_1.4.zip">甘味の廃屋</a></th>
   </tr>
   <tr>
@@ -152,7 +146,6 @@
 <h2 class="news-title">読み物 シナリオ</h2>
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_stories01.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/wiki/Ep_X">Ep.X</a></th>
   </tr>
   <tr>
@@ -176,14 +169,13 @@
     <td>開発中</td>
   </tr>
   <tr>
-    <td colspan =3>「uploader」にて配布中、本サイトからDLはお待ちください<br>＊0話(旧-総会員になった日)同梱、獲得アイテム画像差し替え実施予定＊</td>
+    <td colspan =3>＊0話(旧-総会員になった日)同梱、獲得アイテム画像差し替え実施予定＊</td>
   </tr>
 </table>
 
 <h2 class="news-title">企画参加 シナリオ</h2>
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_event01.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2>【2025/2月クソシナRTA-火晶石】一様参加<br><a href="https://github.com/swdf-kuroko/EDR-Archives/blob/main/Cacao1.1.7z">魅惑と幻の味</a></th>
   </tr>
   <tr>
@@ -201,11 +193,16 @@
     <td colspan =2><p>＊アワード方式周回
     <br />2月と言えばとの合い盛り すべてのEpをみると？</td>
   </tr>
+ <tr>
+＊重要なお知らせ＊<br />
+ <td colspan =2>「uploader」閉鎖に伴い11/25を持って配布一時停止になる素材を含みます。<br />
+システム回りで別の不具合が出たとしても画像の差し替えは致しません。</td>
+  </tr>
 </table>
+
 
 <table border>
   <tr>
-    <th rowspan=6><img class="article-groupImg" src="https://titlogic.web.fc2.com/img/catalog_event02.jpg" alt="" width="298" height="275" /></th>
     <th colspan =2>【蒼の邂逅】参加シナリオ<br><a href="https://github.com/swdf-kuroko/EDR-Archives/wiki/Kamome">貸し船屋「カモメ」</a></th>
   </tr>
   <tr>
@@ -224,5 +221,11 @@
 Py版はSkinType:Modern/School専用対応有  <br />
     <br />釣った魚は同シナリオ内買取対応しています。</td>
   </tr>
+ <tr>
+＊重要なお知らせ＊<br />
+ <td colspan =2>「uploader」閉鎖に伴い11/25を持って配布一時停止になる素材を含みます。<br />
+システム回りで別の不具合が出たとしても画像の差し替えは致しません。</td>
+  </tr>
 </table>
+
 </html>
