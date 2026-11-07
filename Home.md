@@ -12,6 +12,7 @@
 <h2>更新履歴</h2>
 <p><b>現在、FC2版を移植中です<br /></b></p>
 <div class="infotable">
+<p>2026年11月07日<time datetime="2026-06-02">一部シナリオの「uploader」閉鎖後対応を追記、「<a href="https://github.com/swdf-kuroko/EDR-Archives/releases/tag/CW-Crossroads">Ep.1 合同採用訓練</a>」公開中</time></p>
 <p>2026年10月26日<time datetime="2026-06-02">SCENARIOとResourceにページを分割、リソース系移植完了</time></p>
 <p>2026年10月24日<time datetime="2026-06-02">移植開始</time></p>
 </div>
