@@ -146,7 +146,7 @@
 <h2 class="news-title">読み物 シナリオ</h2>
 <table border>
   <tr>
-    <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/wiki/Ep_X">Ep.X</a></th>
+    <th colspan =2><a href="https://github.com/swdf-kuroko/EDR-Archives/releases#release-CW-Crossroads">Ep.X</a></th>
   </tr>
   <tr>
     <td>対応エンジン</td>
